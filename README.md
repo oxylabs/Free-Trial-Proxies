@@ -8,7 +8,9 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
-Explore our [ Free Trial Proxies ](https://oxylabs.io/products/free-trial-proxies?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877) with a 7-day trial for businesses and a 3-day money-back guarantee for individuals. Our versatile proxies support HTTP, HTTPS, & SOCKS5 protocols, ensuring efficient data collection. Perfect for web scraping, these proxies offer both Residential & Datacenter IPs. Get started easily with our user-friendly guide at Free Trial Proxies.
+Explore our [ Free Trial Proxies ](https://oxylabs.io/products/free-trial-proxies?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877) with a 3-day money-back guarantee for individuals. Our versatile proxies support HTTP, HTTPS, & SOCKS5 protocols, ensuring efficient data collection. Perfect for web scraping, these proxies offer both Residential & Datacenter IPs. Get started easily with our user-friendly guide at Free Trial Proxies.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 
 ### Quick and easy integration
